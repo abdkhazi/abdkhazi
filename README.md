@@ -1,8 +1,8 @@
 # Hi, I'm Abdullah 👋
 
-Over the past four years, i have worked across consulting and the Retail industry, focusing on translating analysis into decisions people can act on.
+Over the past four years, i have worked across consulting and the Retail industry, focusing on translating analysis into decisions clients can act on.
 
-Currently a Data Analyst in London, with an MSc in Business Analytics from the University of Leeds.
+Currently a Data Analyst in London, with a recent MSc in Business Analytics from the University of Leeds.
 
 ---
 
