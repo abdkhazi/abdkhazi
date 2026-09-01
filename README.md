@@ -25,4 +25,4 @@ I'm deepening my work in applied natural language processing and generative AI �
 ### 📫 Get in touch
 
 - 📧 abdullahkhazi@gmail.com
-- 💼 [LinkedIn]([#](https://www.linkedin.com/in/abdullah-khazi-946a81192/))
+- 💼 LinkedIn - https://www.linkedin.com/in/abdullah-khazi-946a81192/
